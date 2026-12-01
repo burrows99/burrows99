@@ -1,8 +1,8 @@
 {
   "merged_search": "https://github.com/search?type=pullrequests&q=is%3Apr+author%3Aburrows99+is%3Amerged+-user%3Aburrows99+-org%3Ahestahealth+-org%3Amacquery-labs+-repo%3Akarammm%2Fmacquery+-repo%3Apesto-students%2Fp11-mohammad-burrows99",
   "more": {
-    "projects": 30,
-    "open": 36,
+    "projects": 27,
+    "open": 32,
     "link": "https://github.com/pulls?q=is%3Apr+author%3Aburrows99+is%3Aopen+archived%3Afalse+-user%3Aburrows99+-org%3Ahestahealth+-org%3Amacquery-labs+-org%3Apesto-students"
   },
   "projects": [
@@ -191,8 +191,8 @@
       "repo": "aixolotl/microsoft-planner-mcp",
       "id": 217708080,
       "status": "merged",
-      "count": 6,
-      "highlight": "built the FastMCP server, OBO auth and Planner service layer",
+      "count": 13,
+      "highlight": "built the FastMCP server, OBO auth and Planner service layer; per-user rate limits, paged request headers",
       "color": "#0078D4"
     },
     {
@@ -248,6 +248,33 @@
       "count": 2,
       "color": "#339AF0",
       "highlight": "TagsInput splitChars treated literally; MultiSelect keeps disabled values on Backspace"
+    },
+    {
+      "name": "LiteSVM",
+      "repo": "LiteSVM/litesvm",
+      "id": 154502493,
+      "status": "merged",
+      "count": 2,
+      "color": "#9945FF",
+      "highlight": "failed durable-nonce transactions advance the nonce; drained fee payers removed"
+    },
+    {
+      "name": "Jupyter Chat",
+      "repo": "jupyterlab/jupyter-chat",
+      "id": 22800682,
+      "status": "merged",
+      "count": 2,
+      "color": "#F37626",
+      "highlight": "removing attachments when editing a message; no stacking under a hidden deleted message"
+    },
+    {
+      "name": "Semantic Router",
+      "repo": "vllm-project/semantic-router",
+      "id": 136984999,
+      "status": "merged",
+      "count": 1,
+      "color": "#30A2FF",
+      "highlight": "Operator startup probe applies its initialDelaySeconds"
     },
     {
       "name": "Lexical",
@@ -349,15 +376,6 @@
       "highlight": "audio and video blocks kept out of eviction; non-UTF-8 uploads byte-for-byte"
     },
     {
-      "name": "LiteSVM",
-      "repo": "LiteSVM/litesvm",
-      "id": 154502493,
-      "status": "open",
-      "count": 2,
-      "color": "#9945FF",
-      "highlight": "failed durable-nonce transactions advance the nonce; drained fee payers removed"
-    },
-    {
       "name": "MLflow",
       "repo": "mlflow/mlflow",
       "id": 39938107,
@@ -428,15 +446,6 @@
       "count": 2,
       "color": "#4285F4",
       "highlight": "SQLite keeps JSON-like text as a string; omitted optional prompt arguments render empty"
-    },
-    {
-      "name": "Planner MCP",
-      "repo": "aixolotl/microsoft-planner-mcp",
-      "id": 217708080,
-      "status": "open",
-      "count": 7,
-      "color": "#0078D4",
-      "highlight": "per-user rate limits, task filters on unknown fields, request headers on every page"
     },
     {
       "name": "Langflow",
