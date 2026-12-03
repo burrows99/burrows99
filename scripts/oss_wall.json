@@ -1,8 +1,8 @@
 {
   "merged_search": "https://github.com/search?type=pullrequests&q=is%3Apr+author%3Aburrows99+is%3Amerged+-user%3Aburrows99+-org%3Ahestahealth+-org%3Amacquery-labs+-repo%3Akarammm%2Fmacquery+-repo%3Apesto-students%2Fp11-mohammad-burrows99",
   "more": {
-    "projects": 27,
-    "open": 32,
+    "projects": 29,
+    "open": 35,
     "link": "https://github.com/pulls?q=is%3Apr+author%3Aburrows99+is%3Aopen+archived%3Afalse+-user%3Aburrows99+-org%3Ahestahealth+-org%3Amacquery-labs+-org%3Apesto-students"
   },
   "projects": [
@@ -227,9 +227,9 @@
       "repo": "recharts/recharts",
       "id": 13690587,
       "status": "merged",
-      "count": 2,
+      "count": 3,
       "color": "#8884D8",
-      "highlight": "Brush travellers move correctly with the keyboard"
+      "highlight": "Brush travellers move correctly with the keyboard; traveller reports its data index as the slider value"
     },
     {
       "name": "WeKnora",
@@ -272,9 +272,27 @@
       "repo": "vllm-project/semantic-router",
       "id": 136984999,
       "status": "merged",
-      "count": 1,
+      "count": 2,
       "color": "#30A2FF",
-      "highlight": "Operator startup probe applies its initialDelaySeconds"
+      "highlight": "Operator startup probe delay; dashboard drafts reset on Discard changes"
+    },
+    {
+      "name": "Docling Serve",
+      "repo": "docling-project/docling-serve",
+      "id": 188446108,
+      "status": "merged",
+      "count": 4,
+      "color": "#1E3A8A",
+      "highlight": "IBM's document-conversion API UI: comma lists, JSON option boxes, re-picking a file, API key in the copied curl"
+    },
+    {
+      "name": "Pipecat",
+      "repo": "pipecat-ai/pipecat",
+      "id": 169612734,
+      "status": "merged",
+      "count": 1,
+      "color": "#111827",
+      "highlight": "strip_markdown keeps backslash-escaped characters as text"
     },
     {
       "name": "Lexical",
@@ -290,9 +308,9 @@
       "repo": "facebookresearch/faiss",
       "id": 16943930,
       "status": "open",
-      "count": 1,
+      "count": 2,
       "color": "#1877F2",
-      "highlight": "Meta: keep the ids array alive in add_preassigned"
+      "highlight": "Meta: keep the ids array alive in add_preassigned; no-argument constructors for classes that keep references"
     },
     {
       "name": "Next.js",
@@ -418,7 +436,7 @@
       "status": "open",
       "count": 2,
       "color": "#615CED",
-      "highlight": "mask nested /config secrets, /copy N skips tool-call turns"
+      "highlight": "mask nested /config secrets (approved), /copy N skips tool-call turns"
     },
     {
       "name": "MetaMask",
@@ -455,6 +473,42 @@
       "count": 1,
       "color": "#7528FC",
       "highlight": "flows list shows the last page after the current page empties"
+    },
+    {
+      "name": "go-github",
+      "repo": "google/go-github",
+      "id": 1342004,
+      "status": "open",
+      "count": 2,
+      "color": "#00ADD8",
+      "highlight": "cursor pagination for ListAttestations; token paging for IdP groups"
+    },
+    {
+      "name": "zstd",
+      "repo": "meta/zstd",
+      "id": 69631,
+      "status": "open",
+      "count": 2,
+      "color": "#0866FF",
+      "highlight": "Meta: -l reports a cut-short frame as truncated; --fast/--long reject trailing characters"
+    },
+    {
+      "name": "TypeSpec",
+      "repo": "microsoft/typespec",
+      "id": 6154722,
+      "status": "open",
+      "count": 1,
+      "color": "#5C2D91",
+      "highlight": "Microsoft: only the last of several doc comments applies"
+    },
+    {
+      "name": "Pkl",
+      "repo": "apple/pkl",
+      "id": 10639145,
+      "status": "open",
+      "count": 1,
+      "color": "#4B5563",
+      "highlight": "Apple: project options for pkl project resolve"
     },
     {
       "name": "DebugMCP",
