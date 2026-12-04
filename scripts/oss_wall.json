@@ -1,8 +1,8 @@
 {
   "merged_search": "https://github.com/search?type=pullrequests&q=is%3Apr+author%3Aburrows99+is%3Amerged+-user%3Aburrows99+-org%3Ahestahealth+-org%3Amacquery-labs+-repo%3Akarammm%2Fmacquery+-repo%3Apesto-students%2Fp11-mohammad-burrows99",
   "more": {
-    "projects": 29,
-    "open": 35,
+    "projects": 34,
+    "open": 40,
     "link": "https://github.com/pulls?q=is%3Apr+author%3Aburrows99+is%3Aopen+archived%3Afalse+-user%3Aburrows99+-org%3Ahestahealth+-org%3Amacquery-labs+-org%3Apesto-students"
   },
   "projects": [
@@ -295,6 +295,15 @@
       "highlight": "strip_markdown keeps backslash-escaped characters as text"
     },
     {
+      "name": "Svelte",
+      "repo": "sveltejs/svelte",
+      "id": 23617963,
+      "status": "merged",
+      "count": 3,
+      "color": "#FF3E00",
+      "highlight": "svelte migrate: quoted this in svelte:component, children-prop clash, let: on a component without default slot content"
+    },
+    {
       "name": "Lexical",
       "repo": "meta/lexical",
       "id": 69631,
@@ -302,6 +311,60 @@
       "count": 4,
       "color": "#0866FF",
       "highlight": "Meta: font-size input, roving-toolbar keys, floating toolbar after a block drag (all 4 approved)"
+    },
+    {
+      "name": "Node.js",
+      "repo": "nodejs/node",
+      "id": 9950313,
+      "status": "open",
+      "count": 1,
+      "color": "#5FA04E",
+      "highlight": "VFS writes accept any ArrayBufferView"
+    },
+    {
+      "name": "Vite",
+      "repo": "vitejs/vite",
+      "id": 65625612,
+      "status": "open",
+      "count": 1,
+      "color": "#646CFF",
+      "highlight": "plugin-legacy keeps the CSS vendor prefixes the target browsers need"
+    },
+    {
+      "name": "Tailwind CSS",
+      "repo": "tailwindlabs/tailwindcss",
+      "id": 67109815,
+      "status": "open",
+      "count": 2,
+      "color": "#06B6D4",
+      "highlight": "no dead opacity-modifier suggestions; getVariants() selectors for before: and after:"
+    },
+    {
+      "name": "Tauri",
+      "repo": "tauri-apps/tauri",
+      "id": 54536011,
+      "status": "open",
+      "count": 2,
+      "color": "#FFC131",
+      "highlight": "path.normalize/join keep leading ..; path.dirname of a bare name is ."
+    },
+    {
+      "name": "Prettier",
+      "repo": "prettier/prettier",
+      "id": 25822731,
+      "status": "open",
+      "count": 2,
+      "color": "#1A2B34",
+      "highlight": "stable blank line after an indented Markdown code block; Vue/HTML handlers ignore stray semicolons"
+    },
+    {
+      "name": "Biome",
+      "repo": "biomejs/biome",
+      "id": 140182603,
+      "status": "open",
+      "count": 1,
+      "color": "#60A5FA",
+      "highlight": "a11y rules treat <slot> as content"
     },
     {
       "name": "Faiss",
@@ -452,9 +515,9 @@
       "repo": "github/github-mcp-server",
       "id": 9919,
       "status": "open",
-      "count": 1,
+      "count": 2,
       "color": "#24292F",
-      "highlight": "annotated tags resolve to their commit in get_file_contents"
+      "highlight": "annotated tags resolve to their commit in get_file_contents; workflow run conclusions in the actions_list filter"
     },
     {
       "name": "MCP Toolbox",
@@ -497,18 +560,18 @@
       "repo": "microsoft/typespec",
       "id": 6154722,
       "status": "open",
-      "count": 1,
+      "count": 2,
       "color": "#5C2D91",
-      "highlight": "Microsoft: only the last of several doc comments applies"
+      "highlight": "Microsoft: only the last of several doc comments applies; augment decorators on a template parameter reported"
     },
     {
       "name": "Pkl",
       "repo": "apple/pkl",
       "id": 10639145,
       "status": "open",
-      "count": 1,
+      "count": 2,
       "color": "#4B5563",
-      "highlight": "Apple: project options for pkl project resolve"
+      "highlight": "Apple: project options for pkl project resolve; amended Dynamic rendered as Properties"
     },
     {
       "name": "DebugMCP",
