@@ -1,8 +1,8 @@
 {
   "merged_search": "https://github.com/search?type=pullrequests&q=is%3Apr+author%3Aburrows99+is%3Amerged+-user%3Aburrows99+-org%3Ahestahealth+-org%3Amacquery-labs+-repo%3Akarammm%2Fmacquery+-repo%3Apesto-students%2Fp11-mohammad-burrows99",
   "more": {
-    "projects": 34,
-    "open": 40,
+    "projects": 32,
+    "open": 36,
     "link": "https://github.com/pulls?q=is%3Apr+author%3Aburrows99+is%3Aopen+archived%3Afalse+-user%3Aburrows99+-org%3Ahestahealth+-org%3Amacquery-labs+-org%3Apesto-students"
   },
   "projects": [
@@ -137,9 +137,9 @@
       "repo": "react/metro",
       "id": 102812,
       "status": "merged",
-      "count": 4,
+      "count": 6,
       "color": "#087EA4",
-      "highlight": "Meta's React Native bundler: constant folding keeps side effects and hoisted vars; inline-requires branches; export * __esModule"
+      "highlight": "Meta's React Native bundler: constant folding keeps side effects and hoisted vars; inline-requires branches; export * __esModule; private methods named in function maps"
     },
     {
       "name": "Prefect",
@@ -209,9 +209,9 @@
       "repo": "amannn/next-intl",
       "id": 4038316,
       "status": "merged",
-      "count": 1,
+      "count": 2,
       "color": "#1E293B",
-      "highlight": "localeCookie flags set to false (and undefined/null) stay out of the client cookie"
+      "highlight": "localeCookie flags set to false (and undefined/null) stay out of the client cookie; alternate links leave out search params when domains are configured"
     },
     {
       "name": "GitHub MCP",
@@ -304,6 +304,24 @@
       "highlight": "svelte migrate: quoted this in svelte:component, children-prop clash, let: on a component without default slot content"
     },
     {
+      "name": "Tailwind CSS",
+      "repo": "tailwindlabs/tailwindcss",
+      "id": 67109815,
+      "status": "merged",
+      "count": 1,
+      "color": "#06B6D4",
+      "highlight": "getVariants() returns selectors for before: and after:"
+    },
+    {
+      "name": "TypeSpec",
+      "repo": "microsoft/typespec",
+      "id": 6154722,
+      "status": "merged",
+      "count": 1,
+      "color": "#5C2D91",
+      "highlight": "Microsoft: augment decorators that target a template parameter are reported"
+    },
+    {
       "name": "Lexical",
       "repo": "meta/lexical",
       "id": 69631,
@@ -335,9 +353,9 @@
       "repo": "tailwindlabs/tailwindcss",
       "id": 67109815,
       "status": "open",
-      "count": 2,
+      "count": 1,
       "color": "#06B6D4",
-      "highlight": "no dead opacity-modifier suggestions; getVariants() selectors for before: and after:"
+      "highlight": "no dead opacity-modifier suggestions"
     },
     {
       "name": "Tauri",
@@ -355,7 +373,7 @@
       "status": "open",
       "count": 2,
       "color": "#1A2B34",
-      "highlight": "stable blank line after an indented Markdown code block; Vue/HTML handlers ignore stray semicolons"
+      "highlight": "stable blank line after an indented Markdown code block; Vue/HTML handlers ignore stray semicolons (approved)"
     },
     {
       "name": "Biome",
@@ -481,7 +499,7 @@
       "status": "open",
       "count": 3,
       "color": "#1E325C",
-      "highlight": "RTL messages that start with a mention, textbox focus after Threads, typing while editing"
+      "highlight": "RTL messages that start with a mention (approved), textbox focus after Threads, typing while editing"
     },
     {
       "name": "NocoDB",
@@ -560,18 +578,18 @@
       "repo": "microsoft/typespec",
       "id": 6154722,
       "status": "open",
-      "count": 2,
+      "count": 1,
       "color": "#5C2D91",
-      "highlight": "Microsoft: only the last of several doc comments applies; augment decorators on a template parameter reported"
+      "highlight": "Microsoft: only the last of several doc comments applies"
     },
     {
       "name": "Pkl",
       "repo": "apple/pkl",
       "id": 10639145,
       "status": "open",
-      "count": 2,
+      "count": 1,
       "color": "#4B5563",
-      "highlight": "Apple: project options for pkl project resolve; amended Dynamic rendered as Properties"
+      "highlight": "Apple: project options for pkl project resolve"
     },
     {
       "name": "DebugMCP",
