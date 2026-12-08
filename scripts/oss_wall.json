@@ -322,6 +322,24 @@
       "highlight": "Microsoft: augment decorators that target a template parameter are reported"
     },
     {
+      "name": "Grafana",
+      "repo": "grafana/grafana",
+      "id": 7195757,
+      "status": "merged",
+      "count": 1,
+      "highlight": "playlist names no longer escaped in the delete confirmation and button labels",
+      "color": "#F46800"
+    },
+    {
+      "name": "go-github",
+      "repo": "google/go-github",
+      "id": 1342004,
+      "status": "merged",
+      "count": 1,
+      "color": "#00ADD8",
+      "highlight": "IdP group iterator pages by token"
+    },
+    {
       "name": "Lexical",
       "repo": "meta/lexical",
       "id": 69631,
@@ -385,6 +403,33 @@
       "highlight": "a11y rules treat <slot> as content"
     },
     {
+      "name": "Puppeteer",
+      "repo": "puppeteer/puppeteer",
+      "id": 6906516,
+      "status": "open",
+      "count": 2,
+      "color": "#00A98F",
+      "highlight": "toElement() works for SVG elements; console text shows symbol descriptions"
+    },
+    {
+      "name": "Ant Design",
+      "repo": "ant-design/ant-design",
+      "id": 12101536,
+      "status": "open",
+      "count": 2,
+      "color": "#1677FF",
+      "highlight": "Transfer list direction in RTL; string span on Col breakpoint props"
+    },
+    {
+      "name": "Spec Kit",
+      "repo": "github/spec-kit",
+      "id": 9919,
+      "status": "open",
+      "count": 2,
+      "color": "#24292F",
+      "highlight": "GitHub: manifest hashes refreshed after preset add/remove; Forge core commands under hyphenated filenames"
+    },
+    {
       "name": "Faiss",
       "repo": "facebookresearch/faiss",
       "id": 16943930,
@@ -428,15 +473,6 @@
       "count": 1,
       "highlight": "Metrics API scaler label matchers (approved)",
       "color": "#3264C8"
-    },
-    {
-      "name": "Grafana",
-      "repo": "grafana/grafana",
-      "id": 7195757,
-      "status": "open",
-      "count": 1,
-      "highlight": "unescaped playlist names on delete (approved)",
-      "color": "#F46800"
     },
     {
       "name": "Warp",
@@ -560,9 +596,9 @@
       "repo": "google/go-github",
       "id": 1342004,
       "status": "open",
-      "count": 2,
+      "count": 1,
       "color": "#00ADD8",
-      "highlight": "cursor pagination for ListAttestations; token paging for IdP groups"
+      "highlight": "cursor pagination for ListAttestations (approved)"
     },
     {
       "name": "zstd",
